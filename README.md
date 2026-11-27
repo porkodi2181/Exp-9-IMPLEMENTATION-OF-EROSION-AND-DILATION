@@ -88,11 +88,19 @@ plt.axis('off')
 
 # Output
 
+<img width="657" height="880" alt="image" src="https://github.com/user-attachments/assets/51ab054f-ea30-4310-a0ba-ed8ebc993a11" />
+
 ## Original Image
+<img width="742" height="557" alt="image" src="https://github.com/user-attachments/assets/4831fd1e-3a99-44a9-b040-a06e708de373" />
 
 ## Erosion
 
+
+<img width="967" height="565" alt="image" src="https://github.com/user-attachments/assets/7504a463-b1c3-455e-aa55-55f4855fcb44" />
+
 ## Dilation
+
+<img width="703" height="551" alt="image" src="https://github.com/user-attachments/assets/44bd656e-de16-4d42-8f4f-00195fe83fb9" />
 
 # Result
 Thus, the morphological operations Erosion and Dilation are successfully implemented using OpenCV.
